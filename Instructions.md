@@ -49,6 +49,9 @@ Go to the dropdown menu on the top-lefthand corner and select "Create new agent"
 
 > Dialog intent: lights - off IFTTT Event: lights_off
 
+![](https://github.com/rainyraina/dialogflow_ifttt_webhooks_smartlight/blob/master/github_photos/connections.PNG)
+
+
     
 # 4. Start your Telegram Bot
 - Type "/start" and "lights"
