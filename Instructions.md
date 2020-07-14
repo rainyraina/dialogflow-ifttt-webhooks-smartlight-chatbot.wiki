@@ -52,6 +52,8 @@ Go to the dropdown menu on the top-lefthand corner and select "Create new agent"
 ### 1.4 Click on "View" and you should see the URL of your fulfillment: https://<app_name>.herokuapp.com/fulfillment
 * Copy the Fulfillment URL and paste it under Dialogflow's Fulfillment > Webhook > URL*
 * Basic Auth(Default): Username and password is "test" 
+
+![](https://github.com/rainyraina/dialogflow_ifttt_webhooks_smartlight/blob/master/github_photos/fulfillment.PNG)
 ### 1.5 IFTTT Events URL: Browse to https://ifttt.com/maker_webhooks/settings and copy the URL
 ### 1.6 Connections:
 
@@ -60,8 +62,5 @@ Go to the dropdown menu on the top-lefthand corner and select "Create new agent"
     
 # 4. Start your Telegram Bot
 - Type "/start" and "lights"
-    
-            
-
           
         
